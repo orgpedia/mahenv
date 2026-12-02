@@ -6,7 +6,7 @@
     "sha256": "8befcf8ad1e88b8cc7d53640031406658bb321f167cdf1cbeec9924a35b13353"
   },
   "state": {
-    "last_revision": 19,
+    "last_revision": 31,
     "edits_file": "202403041544128204.pdf.edits.yml",
     "edits_hash": "",
     "steps": {},
@@ -19,31 +19,36 @@
       "budget_ocr": "ef68618507703f90 707c5d253c64e44b 1",
       "gcv_page": "- - 0",
       "words": "2a001933451f170f c278683888c3a678 1",
-      "text_check": "b9e075f4b9916a71 b9aded3fe6e4afea 1",
-      "shapes": "- - 1",
-      "lines": "88bb7985816951df b0740a040da2c7e3 1",
-      "layout": "6affee4ace559a42 3887b2574d6d5431 1",
-      "tables": "4fa59a9a22c50f93 4e78b297cbea5edb 1",
-      "table_check": "8186abfe6fbe125c 690e34105699c064 1",
-      "split": "afdaef44eb59bc33 982d2db036731872 1",
-      "roles": "1818ad45e628b4f3 a931429670d69c96 1",
-      "lists": "375645dcb420651e ca6a9365594e9730 1",
-      "role_check": "9a0871295505f684 7a1ce6778d67e994 1",
-      "block_check": "adfeb82a9059b751 d6452ba4f77f21a8 1",
-      "values": "06618438ed9fa79b a9629ccafecc5585 1",
-      "issues_report": "- - 1",
-      "repeats_report": "- - 1",
-      "tables_report": "- - 1"
+      "text_check": "0c7ca3eb743247c6 bec5d3082a17dc5c 1",
+      "shapes": "cc0488d70622fa13 6793eaf7527243ec 1",
+      "lines": "5640dfc2b513fa82 bfe539fb29d0adfa 1",
+      "layout": "445c3c4b221f97a5 e8ef34722bd721ad 1",
+      "tables": "4c45c32a31b96c17 4918647a15f43691 1",
+      "table_check": "872dbf01021a9c5a adebf1be77793f4e 1",
+      "split": "60aed81578f13f6e 21c1a36ea9202c8c 1",
+      "roles": "5ad73491fef6226f bbb2a536668ed21f 1",
+      "lists": "88a95379d260bde7 4606bb26e741a9ae 1",
+      "role_check": "17c93d0bd6669d28 5e1d9136fc0a5cdd 1",
+      "block_check": "12b87f7a767e26b5 fde539a576849586 1",
+      "values": "5646bd3b4655902a 73575fc643251491 1",
+      "issues_report": "d57812f4190fd6f5 - 1",
+      "repeats_report": "7d4f85cf29f47b00 - 1",
+      "tables_report": "a5051a8623315584 - 1"
     }
   },
   "status": "done",
   "issues": {
-    "total": 4,
+    "total": 3,
     "by_code": {
       "core:block_unfinished": {
         "severity": "info",
-        "count": 4,
+        "count": 2,
         "step": "block_check"
+      },
+      "core:section_inferred": {
+        "severity": "info",
+        "count": 1,
+        "step": "role_check"
       }
     }
   },
@@ -61,22 +66,22 @@
     "lines": {
       "task": "ruled_lines",
       "version": "1",
-      "config_hash": "4f706b173995149c"
+      "config_hash": "8e98afcc6ccfb907"
     },
     "layout": {
       "task": "pdftable_finder",
       "version": "4",
-      "config_hash": "73a5da94cb815e43"
+      "config_hash": "340226968acbc351"
     },
     "tables": {
       "task": "pdftable_cells",
       "version": "4",
-      "config_hash": "351dc1f0d6ff199b"
+      "config_hash": "45d4351484c281d2"
     },
     "table_check": {
       "task": "ruled_table_check",
       "version": "1",
-      "config_hash": "49d9164e34fe06f1"
+      "config_hash": "77b024489bab893f"
     },
     "split": {
       "task": "section_splitter",
@@ -86,7 +91,7 @@
     "roles": {
       "task": "pattern_tagger",
       "version": "1",
-      "config_hash": "5b49df4bca246c23"
+      "config_hash": "7be78b47ec51d118"
     },
     "lists": {
       "task": "list_finder",
@@ -127,15 +132,21 @@
       "task": "pick",
       "version": "1",
       "config_hash": "9b85476aebb911e4"
+    },
+    "shapes": {
+      "task": "pdf_shapes",
+      "version": "1",
+      "config_hash": "36998248cd95227f"
     }
   },
   "output": {
     "path": "../../export/build_doc_/202403041544128204.pdf.govdoc.json.zst",
-    "sha256": "9c336f9979cde9f32770e25cd2dff55865cfc9d361231015b8769b60f2222baa",
-    "size": 56090,
-    "revision": 19
+    "sha256": "ec762555c926ffa0def5b30f6631fdb1488d48281149d42bf1022094722ec541",
+    "size": 63363,
+    "revision": 31
   },
   "pages": 9,
   "image_pages": 0,
-  "fingerprint_applies": "4f093582ffd9ba6a"
+  "fingerprint_applies": "4f093582ffd9ba6a",
+  "fingerprint": "86ccb705d1ee8ca6"
 }
