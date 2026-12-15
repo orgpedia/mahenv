@@ -19,13 +19,13 @@ Over 1,170 files (written by `docflow export`).
 | table_check | `core:table_column_empty` | info | 21 | 1.8% | 77 |
 | table_check | `core:table_rows_missing` | warning | 39 | 3.3% | 43 |
 | role_check | `core:running_header` | warning | 137 | 11.7% | 472 |
-| role_check | `core:section_inferred` | info | 117 | 10.0% | 127 |
+| role_check | `core:section_inferred` | info | 118 | 10.1% | 129 |
 | role_check | `core:role_missing` | warning | 51 | 4.4% | 110 |
-| role_check | `core:marker_sequence` | warning | 42 | 3.6% | 47 |
-| role_check | `core:date_order` | warning | 44 | 3.8% | 44 |
+| role_check | `core:marker_sequence` | warning | 43 | 3.7% | 49 |
+| role_check | `core:date_order` | warning | 45 | 3.8% | 45 |
 | role_check | `core:value_missing` | warning | 9 | 0.8% | 9 |
 | role_check | `core:section_missing` | warning | 7 | 0.6% | 7 |
-| block_check | `core:block_unfinished` | info | 414 | 35.4% | 991 |
+| block_check | `core:block_unfinished` | info | 416 | 35.6% | 1,005 |
 | block_check | `core:table_review` | info | 102 | 8.7% | 139 |
 | block_check | `core:lines_run_together` | info | 12 | 1.0% | 12 |
 <!-- /issues -->
